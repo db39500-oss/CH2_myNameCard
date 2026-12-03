@@ -1,4 +1,4 @@
-// console.log(getBaseFee(17));
+console.log(getBaseFee(17));
 // console.log(getBaseFee(30));
 
 function getBaseFee(age) {
@@ -48,6 +48,8 @@ function calcFee(ageText, day, isMember, hasCoupon = false) {
   return total;
 }
 
+const name = "정우주";
+
 // console.log(getWeekend("토"));
 // console.log(getWeekend("금"));
 // console.log(applyDiscount(50000, true, true));
@@ -55,3 +57,7 @@ function calcFee(ageText, day, isMember, hasCoupon = false) {
 console.log(calcFee("17", "토", true, true));
 console.log(calcFee("abc", "토", true, true));
 console.log(calcFee("30", "금", true, false));
+console.log(calcFee("18", "금", true));
+console.log(
+  calcFee("abc", "월", false, false) ?? `${name}: 나이를 확인해 주세요`,
+);
