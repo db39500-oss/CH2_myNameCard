@@ -64,4 +64,46 @@ console.log(
 
 const members = [
   { name: "이수영", ageText: "17", day: "토", isMember: true, hasCoupon: true },
+  {
+    name: "김칸트",
+    ageText: "30",
+    day: "화",
+    isMember: true,
+    hasCoupon: false,
+  },
+  {
+    name: "박건강",
+    ageText: "70",
+    day: "일",
+    isMember: false,
+    hasCoupon: true,
+  },
+  {
+    name: "최하늘",
+    ageText: "45",
+    day: "수",
+    isMember: false,
+    hasCoupon: false,
+  },
 ];
+
+members.push({
+  name: "정우주",
+  ageText: "abc",
+  day: "토",
+  isMember: false,
+  hasCoupon: false,
+});
+
+members.unshift({
+  name: "한바다",
+  ageText: "8",
+  day: "일",
+  isMember: true,
+  hasCoupon: false,
+});
+
+console.log(`=== 수강생 명단 ===`);
+console.log(
+  `수강생 ${members.length}명 / 첫 번째: ${members[0].name} / 마지막: ${members.at(-1).name}`,
+);
