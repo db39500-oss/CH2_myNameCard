@@ -61,3 +61,7 @@ console.log(calcFee("18", "금", true));
 console.log(
   calcFee("abc", "월", false, false) ?? `${name}: 나이를 확인해 주세요`,
 );
+
+const members = [
+  { name: "이수영", ageText: "17", day: "토", isMember: true, hasCoupon: true },
+];
